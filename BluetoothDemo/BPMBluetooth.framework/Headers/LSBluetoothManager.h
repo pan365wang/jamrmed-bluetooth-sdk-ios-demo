@@ -131,6 +131,7 @@
 - (void)getBattery;
 
 // 获取历史数据
+//all
 //user == 1 用户1
 //user == 2 用户2
 //user == 3 用户3
@@ -138,7 +139,12 @@
 - (void)getHistoryData:(NSInteger)user;
 
 // 删除历史数据
-- (void)clearHistoryData;
+//all
+//user == 1 用户1
+//user == 2 用户2
+//user == 3 用户3
+//user == 4 用户4
+- (void)clearHistoryData:(NSInteger)user;
 
 // 设置提醒任务
 - (void)setRemindTask:(NSString *_Nullable)startTime endTime:(NSString *_Nullable)endTime  hourTime:(NSString *_Nullable)hours;

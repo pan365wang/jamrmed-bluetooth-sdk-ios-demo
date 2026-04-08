@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/LSBluetoothManager.h</key>
 		<data>
-		VgsGtYStzmJlxxvamJ/SPPyfJVs=
+		OQnv/1jNl/LVIS87ii83hzGXGbY=
 		</data>
 		<key>Headers/ResultModel.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3z5XVwVZO/qjORycrlz+y96N6XU=
+		cOm0cRaIFBw8y3uCM95Nbw1J9eo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -51,10 +51,6 @@
 	<dict>
 		<key>Headers/BPMBluetooth.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			56H+VKPq+IRAf3PrK9uAul2IXl0=
-			</data>
 			<key>hash2</key>
 			<data>
 			DRdSZ3a2Jodux3X4iSpgYNRH+RS3NUPKTrDiUTStWtg=
@@ -62,10 +58,6 @@
 		</dict>
 		<key>Headers/HistoryModel.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			a8o2t6absVK5EedJj++MA1Nulgo=
-			</data>
 			<key>hash2</key>
 			<data>
 			/e85bO6pnnUOEfzeOPmtH/tK2ERAdx9G0cM6nL9rKtA=
@@ -73,21 +65,13 @@
 		</dict>
 		<key>Headers/LSBluetoothManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			VgsGtYStzmJlxxvamJ/SPPyfJVs=
-			</data>
 			<key>hash2</key>
 			<data>
-			Q75wcqGFoz2LCo6D5cXkjIk2JdlUvvV5e2WnfTdIr5U=
+			mk3QpPL2/PoVpf3yJKm5UeY7WTZ5AHbH9JILE2ApTv4=
 			</data>
 		</dict>
 		<key>Headers/ResultModel.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			JKqwdpWdrqmqs3AZa2d7TN6Av00=
-			</data>
 			<key>hash2</key>
 			<data>
 			kld+bkj+UcZJCZvJ27ldZyHKfZ5ESjshGRbMRBrccGw=
@@ -95,10 +79,6 @@
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			tfpnfYjPVvRu9wDwpZLrhRteYkg=
-			</data>
 			<key>hash2</key>
 			<data>
 			297jv7RlNiKY+DTv/tFcjvmfXsy4A3iPNo9rywaSBdw=
@@ -106,10 +86,6 @@
 		</dict>
 		<key>en.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			NzQLYqbIOLat7K68XtbOoLgOO+I=
-			</data>
 			<key>hash2</key>
 			<data>
 			4OI/cxWYUKxS2/skDCM5I8gFuHX1ei5L0saNPhUCSYg=
@@ -119,10 +95,6 @@
 		</dict>
 		<key>zh-Hans.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			gdLkgpc7ETB2fu1sN2tWI7fEzQc=
-			</data>
 			<key>hash2</key>
 			<data>
 			Y68o+IjpSeHUAibqrWCgcaS8C5xQFq6FyO686+rAXcs=
