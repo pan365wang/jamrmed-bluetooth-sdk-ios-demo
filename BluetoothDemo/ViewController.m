@@ -86,26 +86,10 @@
 }
 
 - (void)searchAction{
-    UIAlertController *alert = [UIAlertController alertControllerWithTitle:@"发送自定义指令" message:@"请输入16进制指令" preferredStyle:UIAlertControllerStyleAlert];
-    [alert addTextFieldWithConfigurationHandler:^(UITextField * _Nonnull textField) {
-        textField.placeholder = @"如：A1B2C3";
-    }];
-    __block ViewController2 *strongBlock = self;
-    UIAlertAction *ok = [UIAlertAction actionWithTitle:@"确认" style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
-        NSString *cmd = alert.textFields.firstObject.text;
-        if (cmd.length > 0) {
-          
-        }
-    }];
-    UIAlertAction *cancel = [UIAlertAction actionWithTitle:@"取消" style:UIAlertActionStyleCancel handler:nil];
-    [alert addAction:ok];
-    [alert addAction:cancel];
-    [self presentViewController:alert animated:YES completion:nil];
-//    [self stopAction];
-//    [self.peripheralsArr removeAllObjects];
-//    [self.myCareTab reloadData];
-//    [self.manager startBluetoothDevicesDiscovery:contentTextField.text.uppercaseString];
-    
+    [self stopAction];
+    [self.peripheralsArr removeAllObjects];
+    [self.myCareTab reloadData];
+    [self.manager startBluetoothDevicesDiscovery:contentTextField.text.uppercaseString];
 }
 
 - (void)stopAction{

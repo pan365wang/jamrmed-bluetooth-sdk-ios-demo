@@ -111,6 +111,7 @@
     sendTextView.layer.borderColor = [UIColor blackColor].CGColor;
     sendTextView.layer.cornerRadius = 5;
     sendTextView.layoutManager.allowsNonContiguousLayout = NO;
+    sendTextView.editable = NO;
     [self.view addSubview:sendTextView];
     
     textView = [[UITextView alloc] initWithFrame:CGRectMake(30, kScreenHeight- 180, kScreenWidth-60, 130)];
@@ -121,6 +122,7 @@
     textView.layer.borderColor = [UIColor blackColor].CGColor;
     textView.layer.cornerRadius = 5;
     textView.layoutManager.allowsNonContiguousLayout = NO;
+    textView.editable = NO;
     [self.view addSubview:textView];
 }
 
