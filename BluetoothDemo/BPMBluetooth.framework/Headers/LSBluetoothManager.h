@@ -158,6 +158,13 @@
 // NSData转器16进制
 - (NSString *_Nullable)hexStringFromData:(NSData *_Nullable)data;
 
+// 设置用户
+// num=0 (用户1）num=1 (用户2）num=2 (用户3）num=3 (用户4）
+- (void)setUser:(NSInteger)num;
+
+// 发送自定义指令（16进制字符串），自动补xor校验
+- (void)sendCustomCommand:(NSString *_Nonnull)hexString;
+
 @end
 
 

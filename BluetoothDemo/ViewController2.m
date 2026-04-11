@@ -73,7 +73,9 @@
                      @"Obtain historical data",
                      @"Delete historical data",
                      @"Set reminders",
-                     @"Delete reminder"];
+                     @"Delete reminder",
+                     @"USERS INFO",
+                     @"SEND CUSTOM"];
     
     if (self.blueToothModel.peripheral.state == CBPeripheralStateConnected) {
         for (int i=0; i<arr.count; i++) {
@@ -150,9 +152,47 @@
         [self clearData:button];
     } else if (button.tag == 110){
         [self clearData:button];
+    } else if (button.tag == 111){
+        [self USERSINFO:button];
+    } else if (button.tag == 112){
+        [self sendCustomAction:button];
     }
 }
 
+//设置用户
+- (void)USERSINFO:(UIButton *)sender {
+    self.pickerView = [[LPPickView alloc]init];
+    self.pickerView.type = 2;
+    self.pickerView.sexArr = @[@"user 1",@"user 2",@"user 3",@"user 4"];
+    __block ViewController2 *strongBlock = self;
+    self.pickerView.config = ^(NSString *name,NSString *idStr) {
+        strongBlock->selIndex = 11;
+        NSInteger index = idStr.integerValue;
+        [strongBlock->manager setUser:index];
+    };
+    [self.view addSubview:self.pickerView];
+}
+
+
+ // SEND CUSTOM 按钮点击
+- (void)sendCustomAction:(UIButton *)sender {
+    UIAlertController *alert = [UIAlertController alertControllerWithTitle:@"发送自定义指令" message:@"请输入16进制指令" preferredStyle:UIAlertControllerStyleAlert];
+    [alert addTextFieldWithConfigurationHandler:^(UITextField * _Nonnull textField) {
+        textField.placeholder = @"如：A1B2C3";
+    }];
+    __block ViewController2 *strongBlock = self;
+    UIAlertAction *ok = [UIAlertAction actionWithTitle:@"确认" style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
+        NSString *cmd = alert.textFields.firstObject.text;
+        if (cmd.length > 0) {
+            strongBlock->selIndex = 12;
+            [self->manager sendCustomCommand:cmd];
+        }
+    }];
+    UIAlertAction *cancel = [UIAlertAction actionWithTitle:@"取消" style:UIAlertActionStyleCancel handler:nil];
+    [alert addAction:ok];
+    [alert addAction:cancel];
+    [self presentViewController:alert animated:YES completion:nil];
+}
 
 //开始测量
 - (void)LEDMode:(UIButton *)sender {
