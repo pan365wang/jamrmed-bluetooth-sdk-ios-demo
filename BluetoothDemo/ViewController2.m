@@ -151,10 +151,8 @@
     } else if (button.tag == 109){
         [self clearData:button];
     } else if (button.tag == 110){
-        [self clearData:button];
-    } else if (button.tag == 111){
         [self USERSINFO:button];
-    } else if (button.tag == 112){
+    } else if (button.tag == 111){
         [self sendCustomAction:button];
     }
 }
@@ -163,7 +161,7 @@
 - (void)USERSINFO:(UIButton *)sender {
     self.pickerView = [[LPPickView alloc]init];
     self.pickerView.type = 2;
-    self.pickerView.sexArr = @[@"user 1",@"user 2",@"user 3",@"user 4"];
+    self.pickerView.sexArr = @[@"user 1",@"user 2",@"user 3",@"user 4",@"getCurUser"];
     __block ViewController2 *strongBlock = self;
     self.pickerView.config = ^(NSString *name,NSString *idStr) {
         strongBlock->selIndex = 11;

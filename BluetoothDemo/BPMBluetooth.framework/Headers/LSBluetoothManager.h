@@ -144,6 +144,7 @@
 //user == 2 用户2
 //user == 3 用户3
 //user == 4 用户4
+//user == 5 getC//user == 4 用户4urUser
 - (void)clearHistoryData:(NSInteger)user;
 
 // 设置提醒任务
